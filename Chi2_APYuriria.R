@@ -13,8 +13,7 @@ datos <- read_excel("cagto_2022.xlsx", sheet = "Datos_total")
 glimpse(datos)
 
 head(datos)
-
-
+#Filter
 yuriria <- datos %>% 
   filter(`Municipio de levantamiento` == "Yuriria")
 
@@ -45,3 +44,4 @@ prop_fila_df
 prop_col <- prop.table(tab, 2) * 100
 prop_col_df <- as.data.frame.matrix(round(prop_col, 1))
 prop_col_df
+
